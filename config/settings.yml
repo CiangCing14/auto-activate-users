@@ -1,0 +1,4 @@
+plugins:
+  auto_activate_enabled:
+    default: true
+    client: true
